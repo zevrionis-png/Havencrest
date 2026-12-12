@@ -1,0 +1,535 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Havencrest Hotel & Suites in Uyo, Akwa Ibom State, for room and accommodation enquiries.">
+  <meta name="theme-color" content="#173d32">
+
+  <title>Contact & Reservations | Havencrest Hotel & Suites</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    A refined stay in the heart of Uyo, Akwa Ibom.
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="hotel-logo">
+        <span class="logo-symbol">H</span>
+        <span class="logo-text">
+          <strong>HAVENCREST</strong>
+          <small>HOTEL & SUITES</small>
+        </span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-navigation" id="mainNavigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="rooms.html">Rooms & Suites</a>
+        <a href="index.html#facilities">Facilities</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="#reservation-form" class="nav-cta">Make an Enquiry</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero contact-page-hero">
+      <div class="page-hero-overlay"></div>
+
+      <div class="container page-hero-content">
+        <span class="eyebrow">WE ARE HERE TO HELP</span>
+
+        <h1>Let's Plan Your <em>Stay.</em></h1>
+
+        <p>
+          Get in touch with us about accommodation,
+          room availability and guest enquiries.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#reservation-form" class="btn btn-primary">
+            Send an Enquiry
+          </a>
+
+          <a href="#contact-details" class="btn btn-outline">
+            Contact Information
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT INTRO -->
+    <section class="section contact-intro">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">GET IN TOUCH</span>
+
+          <h2>How Can We Assist You?</h2>
+
+          <p>
+            Whether you need information about our rooms,
+            facilities or accommodation arrangements,
+            send us an enquiry.
+          </p>
+        </div>
+
+        <div class="contact-info-grid">
+
+          <article class="contact-info-card">
+            <span class="contact-card-icon">☎</span>
+            <h3>Call Us</h3>
+            <p>Speak with our guest service team.</p>
+            <a href="tel:+2348000000000">+234 800 000 0000</a>
+          </article>
+
+          <article class="contact-info-card">
+            <span class="contact-card-icon">✉</span>
+            <h3>Email Us</h3>
+            <p>Send us your accommodation questions.</p>
+            <a href="mailto:hello@havencrest-demo.com">
+              hello@havencrest-demo.com
+            </a>
+          </article>
+
+          <article class="contact-info-card">
+            <span class="contact-card-icon">⌖</span>
+            <h3>Our Location</h3>
+            <p>Find us in the city of Uyo.</p>
+            <span>Uyo, Akwa Ibom State, Nigeria</span>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- RESERVATION FORM -->
+    <section class="section reservation-form-section" id="reservation-form">
+      <div class="container">
+
+        <div class="reservation-layout">
+
+          <div class="reservation-side-content">
+
+            <span class="eyebrow">RESERVATION ENQUIRY</span>
+
+            <h2>Tell Us About Your Stay.</h2>
+
+            <p>
+              Complete the enquiry form with your preferred
+              room and travel details. Your information will
+              be prepared as a WhatsApp message for the hotel.
+            </p>
+
+            <div class="reservation-benefits">
+
+              <div class="reservation-benefit">
+                <span>01</span>
+                <div>
+                  <h4>Choose Your Room</h4>
+                  <p>Select your preferred accommodation category.</p>
+                </div>
+              </div>
+
+              <div class="reservation-benefit">
+                <span>02</span>
+                <div>
+                  <h4>Provide Your Dates</h4>
+                  <p>Tell us when you intend to arrive and leave.</p>
+                </div>
+              </div>
+
+              <div class="reservation-benefit">
+                <span>03</span>
+                <div>
+                  <h4>Send Your Enquiry</h4>
+                  <p>Review your details and continue through WhatsApp.</p>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="reservation-note">
+              <strong>Please note:</strong>
+              Sending an enquiry does not confirm a reservation.
+              Availability and final prices must be confirmed
+              directly with the hotel.
+            </div>
+
+          </div>
+
+          <div class="reservation-form-card">
+
+            <div class="form-heading">
+              <span class="eyebrow">GUEST DETAILS</span>
+              <h3>Reservation Enquiry Form</h3>
+              <p>Fields marked with * are required.</p>
+            </div>
+
+            <form id="reservationForm">
+
+              <div class="form-row">
+
+                <div class="form-group">
+                  <label for="guestName">Full Name *</label>
+                  <input
+                    type="text"
+                    id="guestName"
+                    name="guestName"
+                    placeholder="Enter your full name"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="guestPhone">Phone Number *</label>
+                  <input
+                    type="tel"
+                    id="guestPhone"
+                    name="guestPhone"
+                    placeholder="+234..."
+                    required
+                  >
+                </div>
+
+              </div>
+
+              <div class="form-group">
+                <label for="guestEmail">Email Address</label>
+                <input
+                  type="email"
+                  id="guestEmail"
+                  name="guestEmail"
+                  placeholder="Enter your email address"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="roomType">Preferred Room *</label>
+
+                <select id="roomType" name="roomType" required>
+                  <option value="">Select a room category</option>
+                  <option value="Standard Room">Standard Room</option>
+                  <option value="Deluxe Room">Deluxe Room</option>
+                  <option value="Executive Suite">Executive Suite</option>
+                  <option value="Family Room">Family Room</option>
+                  <option value="Not Sure Yet">Not Sure Yet</option>
+                  <option value="General Enquiry">General Enquiry</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+
+                <div class="form-group">
+                  <label for="checkIn">Check-in Date *</label>
+                  <input
+                    type="date"
+                    id="checkIn"
+                    name="checkIn"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="checkOut">Check-out Date *</label>
+                  <input
+                    type="date"
+                    id="checkOut"
+                    name="checkOut"
+                    required
+                  >
+                </div>
+
+              </div>
+
+              <div class="form-group">
+                <label for="guestCount">Number of Guests *</label>
+
+                <select id="guestCount" name="guestCount" required>
+                  <option value="">Select number of guests</option>
+                  <option value="1 Guest">1 Guest</option>
+                  <option value="2 Guests">2 Guests</option>
+                  <option value="3 Guests">3 Guests</option>
+                  <option value="4 Guests">4 Guests</option>
+                  <option value="5+ Guests">5+ Guests</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="guestMessage">Additional Information</label>
+
+                <textarea
+                  id="guestMessage"
+                  name="guestMessage"
+                  rows="5"
+                  placeholder="Tell us about any special requests or questions..."
+                ></textarea>
+              </div>
+
+              <div class="form-checkbox">
+                <input
+                  type="checkbox"
+                  id="privacyConsent"
+                  name="privacyConsent"
+                  required
+                >
+
+                <label for="privacyConsent">
+                  I confirm that the information provided is correct
+                  and understand that this is an enquiry, not a confirmed booking.
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary form-submit-btn">
+                Continue to WhatsApp →
+              </button>
+
+              <p class="form-security-note">
+                Your enquiry will open in WhatsApp for review before sending.
+              </p>
+
+              <p
+                id="formFeedback"
+                class="form-feedback"
+                aria-live="polite"
+              ></p>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- GUEST INFORMATION -->
+    <section class="section guest-information-section" id="guest-information">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">GUEST INFORMATION</span>
+          <h2>Useful Details Before Arrival</h2>
+          <p>
+            Review these sample accommodation details
+            before making your enquiry.
+          </p>
+        </div>
+
+        <div class="guest-information-grid">
+
+          <article class="guest-information-card">
+            <span class="info-icon">↗</span>
+            <h3>Check-in Time</h3>
+            <p>2:00 PM</p>
+            <small>Sample arrival time</small>
+          </article>
+
+          <article class="guest-information-card">
+            <span class="info-icon">↙</span>
+            <h3>Check-out Time</h3>
+            <p>12:00 PM</p>
+            <small>Sample departure time</small>
+          </article>
+
+          <article class="guest-information-card">
+            <span class="info-icon">◇</span>
+            <h3>Room Availability</h3>
+            <p>By Confirmation</p>
+            <small>Contact the hotel to enquire</small>
+          </article>
+
+          <article class="guest-information-card">
+            <span class="info-icon">⌖</span>
+            <h3>Location</h3>
+            <p>Uyo</p>
+            <small>Akwa Ibom State, Nigeria</small>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section class="section location-section" id="contact-details">
+      <div class="container">
+
+        <div class="location-layout">
+
+          <div class="location-content">
+
+            <span class="eyebrow">FIND US</span>
+            <h2>Located in Uyo, Akwa Ibom.</h2>
+
+            <p>
+              Havencrest Hotel & Suites is a fictional hotel
+              concept situated in Uyo for this website demonstration.
+            </p>
+
+            <div class="location-detail">
+              <strong>Location</strong>
+              <span>Uyo, Akwa Ibom State, Nigeria</span>
+            </div>
+
+            <div class="location-detail">
+              <strong>Phone</strong>
+              <a href="tel:+2348000000000">+234 800 000 0000</a>
+            </div>
+
+            <div class="location-detail">
+              <strong>Email</strong>
+              <a href="mailto:hello@havencrest-demo.com">
+                hello@havencrest-demo.com
+              </a>
+            </div>
+
+            <div class="location-detail">
+              <strong>Guest Enquiries</strong>
+              <span>Contact us for accommodation information.</span>
+            </div>
+
+          </div>
+
+          <div class="location-map">
+
+            <iframe
+              src="https://maps.google.com/maps?q=Uyo%2C%20Akwa%20Ibom%2C%20Nigeria&t=&z=13&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="420"
+              style="border:0;"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Map showing Uyo, Akwa Ibom State"
+            ></iframe>
+
+            <p class="map-disclaimer">
+              Demo map: This shows the general Uyo area,
+              not the exact location of a real hotel.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="reservation-cta">
+      <div class="container reservation-cta-content">
+
+        <span class="eyebrow">WE LOOK FORWARD TO HEARING FROM YOU</span>
+
+        <h2>Have a Question About Your Stay?</h2>
+
+        <p>
+          Send us an enquiry and let us know how we can assist.
+        </p>
+
+        <a href="#reservation-form" class="btn btn-primary">
+          Start Your Enquiry
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+
+          <a href="index.html" class="hotel-logo footer-logo">
+            <span class="logo-symbol">H</span>
+
+            <span class="logo-text">
+              <strong>HAVENCREST</strong>
+              <small>HOTEL & SUITES</small>
+            </span>
+          </a>
+
+          <p>
+            A refined hospitality experience designed
+            around comfort, privacy and relaxation.
+          </p>
+
+        </div>
+
+        <div class="footer-column">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="index.html#about">About Us</a>
+          <a href="rooms.html">Rooms & Suites</a>
+          <a href="index.html#facilities">Facilities</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Guest Services</h4>
+          <a href="contact.html">Make an Enquiry</a>
+          <a href="#guest-information">Guest Information</a>
+          <a href="#contact-details">Location</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Location</h4>
+          <p>Uyo, Akwa Ibom State</p>
+          <p>Nigeria</p>
+          <a href="#contact-details">Find Us</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          © <span id="currentYear"></span> Havencrest Hotel & Suites.
+          Demo website.
+        </p>
+
+        <p>Website concept by ZEVRIONIS.</p>
+      </div>
+
+      <p class="footer-disclaimer">
+        Fictional hotel created for website demonstration purposes.
+      </p>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
